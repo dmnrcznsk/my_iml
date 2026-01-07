@@ -1,0 +1,14 @@
+# 1. Zablokuj WSZYSTKO
+*
+
+# 2. Ale wchodź do folderów (żeby szukać w nich plików)
+!*/
+
+# 3. Odblokuj pliki .py
+!*.py
+
+# 4. Odblokuj samego gitignora (żeby też poleciał na serwer)
+!.gitignore
+
+# 5. Opcjonalnie: odblokuj pliki z wymaganiami (dobra praktyka)
+!requirements.txt
